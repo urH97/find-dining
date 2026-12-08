@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>파인드 다이닝 프로토타입</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.7 "Noto Sans KR", "Malgun Gothic", sans-serif; color: #191919; background: #fff; word-break: keep-all; }
+  main { max-width: 960px; margin: 0 auto; padding: 40px 20px; display: grid; grid-template-columns: 1fr 377px; gap: 48px; }
+  h1 { margin: 0; font-size: 40px; line-height: 1.3; }
+  .lead { margin: 8px 0 24px; color: #C23F22; font-weight: 700; font-size: 18px; }
+  h2 { margin: 32px 0 8px; padding-top: 16px; border-top: 2px solid #191919; font-size: 20px; }
+  ol { margin: 0; padding-left: 22px; }
+  iframe { box-sizing: content-box; width: 375px; height: 812px; border: 1px solid #d9d9d9; border-radius: 16px; background: #fff; align-self: start; }
+  footer { margin-top: 32px; font-size: 13px; color: #555; }
+  @media (max-width: 800px) { main { grid-template-columns: 1fr; gap: 24px; padding: 24px 0; justify-items: center; } section { padding: 0 20px; } }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <h1>파인드 다이닝</h1>
+    <p class="lead">모두가 납득하는 장소, 같이 정해요</p>
+    <p>주최자 <b>김지수</b>가 되어 친구 5명의 저녁 모임을 만들고 예약해 보세요.</p>
+
+    <h2>따라 하는 순서</h2>
+    <ol>
+      <li>모임 만들기, 참여 링크 생성</li>
+      <li>내 조건 입력하고 저장</li>
+      <li>장소 후보 더보기에서 비교, 카드를 눌러 상세 확인</li>
+      <li>투표하기, 투표 제출</li>
+      <li>대시보드의 투표 상태 표시를 눌러 최종 장소 확인</li>
+      <li>예약 정보 입력, 예약 확정 및 공유</li>
+    </ol>
+
+    <h2>예외 상황: 예약할 수 없을 때</h2>
+    <p>예약 확정 화면을 <b>드래그</b>하면 "장소를 다시 정해야 합니다" 화면이 나옵니다.</p>
+
+    <footer>AI 표기: 이 페이지는 Claude로 제작, 화면의 음식 이미지는 ChatGPT로 제작. 식당 정보는 예시입니다.</footer>
+  </section>
+
+  <iframe title="파인드 다이닝 프로토타입" allowfullscreen
+    src="https://embed.figma.com/proto/mEpafDQXRHel7YNxqK06Ma/find-dining?page-id=82%3A306&node-id=82-307&starting-point-node-id=82%3A307&scaling=min-zoom&content-scaling=fixed&hide-ui=1&footer=false&embed-host=share"></iframe>
+</main>
+</body>
+</html>
